@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Manishika 👋
 
-<!--
-**manishika25mip10074-design/manishika25mip10074-design** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ B.Tech+M.Tech Student (First Year)  
+ VIT Bhopal University  
 
-Here are some ideas to get you started:
+## About Me
+I am a first-year engineering student with a growing interest in technology, digital tools, and programming. I am currently building my foundational knowledge in digital literacy and exploring various platforms that support learning and collaboration.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Goals
+- Develop strong technical and problem-solving skills  
+- Build and showcase projects on GitHub  
+- Learn and apply new technologies over time  
+
+## Currently Learning
+- Digital Literacy  
+- Basics of Programming  
+- Professional Online Platforms  
+
+---
+
+📌 This profile will be updated as I continue to learn and grow.
